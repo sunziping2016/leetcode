@@ -26,6 +26,8 @@
           go
           gopls
           delve
+
+          python3
         ];
         commands = [
           {
