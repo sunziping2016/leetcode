@@ -21,6 +21,10 @@
           rustc
           rust-analyzer
           clippy
+
+          go
+          gopls
+          delve
         ];
         env = [
           {

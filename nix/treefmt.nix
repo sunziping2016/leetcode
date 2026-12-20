@@ -8,6 +8,8 @@
       settings.excludes = [
         ".clang-format"
         ".clangd"
+        "go.mod"
+        "go.sum"
       ];
 
       # cpp
@@ -33,6 +35,9 @@
 
       # toml
       programs.taplo.enable = true;
+
+      # go
+      programs.goimports.enable = true;
     };
   };
 }
