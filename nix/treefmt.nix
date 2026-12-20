@@ -4,7 +4,7 @@
     treefmt = {
       flakeCheck = false;
 
-      settings.on-unmatched = "fatal";
+      settings.on-unmatched = "warn";
       settings.excludes = [
         ".clang-format"
         ".clangd"
@@ -24,6 +24,15 @@
       programs.shellcheck.enable = true;
       settings.formatter.shfmt.includes = [ ".envrc" ];
       settings.formatter.shellcheck.includes = [ ".envrc" ];
+
+      # rust
+      programs.rustfmt.enable = true;
+
+      # python
+      programs.ruff.enable = true;
+
+      # toml
+      programs.taplo.enable = true;
     };
   };
 }

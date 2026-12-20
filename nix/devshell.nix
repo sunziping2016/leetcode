@@ -16,11 +16,20 @@
           clang-tools
           gdb
           (lib.getDev gtest)
+
+          cargo
+          rustc
+          rust-analyzer
+          clippy
         ];
         env = [
           {
             name = "CMAKE_PREFIX_PATH";
             eval = "$DEVSHELL_DIR";
+          }
+          {
+            name = "RUST_SRC_PATH";
+            value = "${pkgs.rustPlatform.rustLibSrc}";
           }
         ];
       };

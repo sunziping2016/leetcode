@@ -11,3 +11,6 @@ result-*
 build
 cmake-build-*
 .cache
+
+# rust
+target
