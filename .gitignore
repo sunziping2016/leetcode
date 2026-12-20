@@ -14,3 +14,6 @@ cmake-build-*
 
 # rust
 target
+
+# generated files
+/.zed/debug.json
