@@ -8,8 +8,8 @@
       settings.excludes = [
         ".clang-format"
         ".clangd"
-        "go.mod"
-        "go.sum"
+        "**/go.mod"
+        "**/go.sum"
       ];
 
       # cpp
