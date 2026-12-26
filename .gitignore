@@ -17,3 +17,6 @@ target
 
 # generated files
 /.zed/debug.json
+
+# python
+__pycache__
